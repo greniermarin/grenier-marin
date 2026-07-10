@@ -168,6 +168,8 @@ export default function Home() {
       { name: "Philippe Cortes",          role: "Plongeur - Photographe sous-marin, Bruno Receveur",        image: "/philippe-cortes.jpg" },
       { name: "Delphine Rousseau-Ventos", role: "Communication",               image: "/delphine-rousseau-ventos.jpg" },
       { name: "Alma Ventos",              role: "Graphisme & design",          image: "/alma-ventos.jpeg" },
+      { name: "Raphaëlle Guibert",        role: "Chargée du volet pédagogique", image: "/raphaelle-guibert.jpeg" },
+      { name: "Jean-Philippe Guibert",    role: "Chargé du volet pédagogique",  image: "/jp-guibert.jpeg" },
     ].map((m) => (
       <li key={m.name} className="flex flex-col">
         <div className="aspect-[4/5] mb-3 border border-white/15 overflow-hidden">
