@@ -10,15 +10,14 @@ import PageHeader from "../components/PageHeader";
 const upcomingEvents = [
   // --- SENSIBILISATION ---
   {
-    category: "Sensibilisation",
+    category: "Restauration",
     categoryColor: "#4a9ede",
     emoji: "",
-    date: "9 mai 2026",
-    title: "Conférence sur la Posidonie",
-    description: "Conférence menée par Philippe et Iris sur la Posidonie, pour l'association RPT (Rassemblement pour la Transition Écologique et Solidaire).",
-    link: "https://www.saintcyrsurmer.fr/vie-associative/annuaire-des-associations-1083/rassemblement-pour-la-transition-ecologique-et-solidaire-rpt-4000.html?cHash=afe7c5afdf0ab9f7e84e5a534038c7a3",
-    linkLabel: "En savoir plus sur le RPT",
-    status: "confirmed", 
+    date: "Décembre 2026",
+    title: "Repiquage expérimental de Posidonie",
+    description: "Premiers tests de repiquage de jeunes pousses déracinées par les tempêtes",
+    link: null,
+    status: "pending",
   },
   {
     category: "Sensibilisation",
@@ -99,6 +98,12 @@ const pastEvents = [
     title: "Discussion avec Luciano Oddone (liste Mme Sama)",
     description: "Échanges autour d'une ferme aquacole, d'une maison de la mer et d'un projet de nurserie à poissons — pas de meilleure nurserie que l'herbier !",
   },
+  {
+    date: "9 mai 2026",
+    emoji: "",
+    title: "Conférence sur la posidonie",
+    description: "Conférence menée par Philippe et Iris sur la Posidonie, pour l'association RPT (Rassemblement pour la Transition Écologique et Solidaire).",
+  }
 ];
 
 // ============================================================
@@ -119,7 +124,7 @@ export default function CalendrierPage() {
         {/* ── UPCOMING EVENTS ── */}
         <section className="w-full mb-20">
           <h3 className="text-2xl font-bold text-[#4ade80] mb-8 flex items-center gap-3">
-            <span>🗓️</span> Actions à venir
+            <span>🗓️</span> Actions à venir/En cours
           </h3>
 
           <div className="flex flex-col gap-4">
