@@ -11,7 +11,7 @@ const upcomingEvents = [
   // --- SENSIBILISATION ---
   {
     category: "Restauration",
-    categoryColor: "#4a9ede",
+    categoryColor: "#4ade80",
     emoji: "",
     date: "Décembre 2026",
     title: "Repiquage expérimental de Posidonie",
