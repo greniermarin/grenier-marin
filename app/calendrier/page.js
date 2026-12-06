@@ -17,7 +17,7 @@ const upcomingEvents = [
     title: "Repiquage expérimental de Posidonie",
     description: "Premiers tests de repiquage de jeunes pousses déracinées par les tempêtes",
     link: null,
-    status: "pending",
+    status: "confirmed",
   },
   {
     category: "Sensibilisation",
